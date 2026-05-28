@@ -81,6 +81,9 @@ export default function Home() {
             <a href="https://github.com/rociiomoraa" target="_blank" rel="noreferrer" className={styles.btn}>
               <i className="ti ti-brand-github" /> GitHub
             </a>
+            <a href="/cv-rocio-garcia.pdf" download="CV_Rocio_Garcia_Mora.pdf" className={styles.btn}>
+              <i className="ti ti-download" /> Descargar CV
+            </a>
           </div>
         </div>
       </section>
@@ -249,6 +252,9 @@ export default function Home() {
           <a href="tel:+34622337967" className={styles.cBtn}><i className="ti ti-phone" />+34 622 33 79 67</a>
           <a href="https://linkedin.com/in/rociiogarciia" target="_blank" rel="noreferrer" className={styles.cBtn}><i className="ti ti-brand-linkedin" />LinkedIn</a>
           <a href="https://github.com/rociiomoraa" target="_blank" rel="noreferrer" className={styles.cBtn}><i className="ti ti-brand-github" />GitHub</a>
+          <a href="/cv-rocio-garcia.pdf" download="CV_Rocio_Garcia_Mora.pdf" className={styles.cBtn}>
+            <i className="ti ti-download" />Descargar CV
+          </a>
         </div>
         <div className={`${styles.contactFoot} rv d4`}>
           <span>Rocío García Mora · 2026</span>
