@@ -1,0 +1,20 @@
+.footer {
+  background: #1a1015;
+  padding: 22px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: rgba(253,246,248,0.25);
+  letter-spacing: .08em;
+}
+.footer a {
+  color: rgba(253,246,248,0.25);
+  text-decoration: none;
+  transition: color .2s;
+}
+.footer a:hover { color: rgba(253,246,248,0.6); }
+
+@media (max-width: 768px) {
+  .footer { flex-direction: column; gap: 6px; padding: 18px 24px; text-align: center; }
+}

@@ -1,0 +1,55 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:      #fdf6f8;
+  --bg2:     #f7eaee;
+  --bg3:     #f0dae1;
+  --ink:     #1a1015;
+  --ink2:    #3d2530;
+  --rose:    #c4426a;
+  --rose2:   #9e2f53;
+  --rose-lt: #f5c8d5;
+  --muted:   #9a7280;
+  --line:    rgba(196,66,106,0.12);
+  --f-serif: 'Playfair Display', serif;
+  --f-sans:  'Plus Jakarta Sans', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--f-sans);
+  font-weight: 300;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* Cursor */
+#c-dot {
+  width: 6px; height: 6px;
+  background: var(--rose); border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9999;
+}
+#c-ring {
+  width: 28px; height: 28px;
+  border: 1px solid var(--rose); border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9998;
+  opacity: 0.4;
+  transition: width .22s, height .22s, opacity .22s;
+}
+body.hovering #c-ring { width: 50px; height: 50px; opacity: .18; }
+
+/* Reveal */
+.rv {
+  opacity: 0; transform: translateY(26px);
+  transition: opacity .75s cubic-bezier(.16,1,.3,1), transform .75s cubic-bezier(.16,1,.3,1);
+}
+.rv.in { opacity: 1; transform: none; }
+.d1 { transition-delay: .1s }
+.d2 { transition-delay: .2s }
+.d3 { transition-delay: .32s }
+.d4 { transition-delay: .44s }

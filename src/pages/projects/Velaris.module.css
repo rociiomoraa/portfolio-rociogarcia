@@ -1,0 +1,165 @@
+/* SHARED BODY TEXT */
+.bodyMuted { font-size: 15px; color: var(--muted); line-height: 1.85; max-width: 700px; }
+.bodyMuted strong { color: var(--ink); font-weight: 400; }
+.bodyMutedDark { font-size: 15px; color: rgba(253,246,248,0.55); line-height: 1.85; max-width: 700px; margin-bottom: 32px; }
+.bodyMutedDark strong { color: rgba(253,246,248,0.85); font-weight: 400; }
+
+/* IMG WRAP */
+.imgWrap { overflow: hidden; border: 1px solid var(--line); }
+.imgWrap img { width: 100%; height: auto; display: block; }
+
+/* RETO GRID */
+.retoGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-top: 8px; }
+
+/* VERA */
+.veraGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-top: 32px; }
+.veraSpecs { display: flex; flex-direction: column; gap: 2px; }
+.veraSpec {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 16px; background: rgba(253,246,248,0.04);
+  border-left: 2px solid transparent;
+  transition: border-color .2s, background .2s;
+}
+.veraSpec:hover { border-left-color: var(--rose-lt); background: rgba(253,246,248,0.07); }
+.veraSpec > i { font-size: 18px; color: var(--rose-lt); margin-top: 2px; flex-shrink: 0; }
+.veraSpec strong { font-size: 13px; color: rgba(253,246,248,0.9); display: block; margin-bottom: 2px; font-weight: 500; }
+.veraSpec span { font-size: 12px; color: rgba(253,246,248,0.4); }
+
+.veraChat { background: rgba(253,246,248,0.04); border: 1px solid rgba(253,246,248,0.08); }
+.veraChatHeader {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 20px; border-bottom: 1px solid rgba(253,246,248,0.08);
+}
+.veraAvatar {
+  width: 36px; height: 36px; background: var(--rose); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--f-serif); font-size: 16px; font-weight: 700; color: #fff;
+}
+.veraChatHeader strong { font-size: 13px; color: rgba(253,246,248,0.9); display: block; font-weight: 500; }
+.veraChatHeader span { font-size: 11px; color: rgba(253,246,248,0.35); letter-spacing: .06em; }
+.veraChatBody { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.bubbleVera {
+  background: rgba(253,246,248,0.07); padding: 12px 16px;
+  font-size: 13px; color: rgba(253,246,248,0.75); line-height: 1.65;
+  border-radius: 0 12px 12px 12px; max-width: 85%;
+}
+.bubbleUser {
+  background: var(--rose); padding: 12px 16px;
+  font-size: 13px; color: #fff; line-height: 1.65;
+  border-radius: 12px 0 12px 12px; max-width: 85%; align-self: flex-end;
+}
+
+/* ARQUITECTURA */
+.archGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 32px; border: 1px solid var(--line); }
+.archLayer { background: var(--bg); padding: 28px 24px; border-top: 3px solid transparent; transition: border-color .25s; }
+.archLayer:hover { border-top-color: var(--rose); }
+.archBadge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--rose); background: var(--rose-lt); padding: 4px 12px;
+  margin-bottom: 14px;
+}
+.archBadge i { font-size: 12px; }
+.archName { font-family: var(--f-serif); font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.archPort { font-size: 11px; color: var(--muted); margin-bottom: 16px; font-family: monospace; }
+.archItems { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.archItems li { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.archItems li:last-child { border-bottom: none; }
+.archItems li::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--rose); opacity: .5; flex-shrink: 0; }
+
+/* STACK GRID */
+.stackGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 32px; }
+.stackCard { background: var(--bg); border: 1px solid var(--line); padding: 24px; border-top: 3px solid transparent; transition: border-color .25s; }
+.stackCard:hover { border-top-color: var(--rose); }
+.stackCard > i { font-size: 28px; color: var(--rose); display: block; margin-bottom: 14px; }
+.stackCard strong { font-size: 14px; font-weight: 500; color: var(--ink); display: block; margin-bottom: 6px; }
+.stackCard p { font-size: 12px; color: var(--muted); line-height: 1.65; }
+
+/* SEGURIDAD */
+.securityGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 32px; }
+.securityItem {
+  display: flex; align-items: flex-start; gap: 16px;
+  background: rgba(253,246,248,0.04); padding: 24px;
+  border-left: 2px solid transparent; transition: border-color .25s, background .25s;
+}
+.securityItem:hover { border-left-color: var(--rose-lt); background: rgba(253,246,248,0.07); }
+.securityIcon {
+  width: 40px; height: 40px; background: rgba(196,66,106,0.15);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.securityIcon i { font-size: 18px; color: var(--rose-lt); }
+.securityItem strong { font-size: 13px; font-weight: 500; color: rgba(253,246,248,0.9); display: block; margin-bottom: 6px; }
+.securityItem p { font-size: 12px; color: rgba(253,246,248,0.45); line-height: 1.7; }
+
+/* ROLES */
+.rolesGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 32px; }
+.roleCard { background: var(--bg2); padding: 28px 24px; }
+.roleCardAccent { background: var(--ink); }
+.roleHeader { display: flex; flex-direction: column; gap: 4px; padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.roleCardAccent .roleHeader { border-bottom-color: rgba(255,255,255,0.1); }
+.roleHeader i { font-size: 22px; color: var(--rose); margin-bottom: 6px; }
+.roleHeader span { font-family: var(--f-serif); font-size: 18px; font-weight: 700; color: var(--ink); }
+.roleCardAccent .roleHeader span { color: #fdf6f8; }
+.roleHeader em { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+.roleCardAccent .roleHeader em { color: rgba(253,246,248,0.35); }
+.roleCard ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.roleCard li { display: flex; align-items: center; gap: 9px; font-size: 13px; color: var(--muted); }
+.roleCardAccent li { color: rgba(253,246,248,0.6); }
+.roleCard li i { font-size: 13px; color: var(--rose); flex-shrink: 0; }
+.roleCardAccent li i { color: var(--rose-lt); }
+
+/* EMAILS */
+.emailGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 32px; }
+.emailCard { background: var(--bg2); padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 3px solid transparent; transition: border-color .25s; }
+.emailCard:hover { border-top-color: var(--rose); }
+.emailDot { width: 10px; height: 10px; border-radius: 50%; display: block; margin-bottom: 4px; }
+.emailCard strong { font-size: 14px; font-weight: 500; color: var(--ink); }
+.emailCard p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+/* PWA */
+.pwaCard {
+  background: var(--ink2); padding: 48px;
+  display: grid; grid-template-columns: 1fr auto; gap: 40px;
+  align-items: center; margin-top: 32px; position: relative; overflow: hidden;
+}
+.pwaCard::before {
+  content: ''; position: absolute; top: -80px; right: -60px;
+  width: 300px; height: 300px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(196,66,106,0.12) 0%, transparent 65%);
+  pointer-events: none;
+}
+.pwaLabel { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--rose-lt); margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+.pwaLabel::before { content: ''; width: 20px; height: 1px; background: var(--rose-lt); }
+.pwaTitle { font-family: var(--f-serif); font-size: clamp(24px,2.5vw,36px); font-weight: 700; color: #fdf6f8; line-height: 1.2; margin-bottom: 12px; }
+.pwaTitle em { font-style: italic; color: var(--rose-lt); }
+.pwaText { font-size: 14px; color: rgba(253,246,248,0.5); line-height: 1.75; }
+.pwaText strong { color: rgba(253,246,248,0.8); font-weight: 400; }
+.pwaShortcuts { display: flex; flex-direction: column; gap: 8px; position: relative; z-index: 1; flex-shrink: 0; }
+.pwaShortcut {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; color: rgba(253,246,248,0.6);
+  padding: 8px 16px; border: 1px solid rgba(253,246,248,0.1); white-space: nowrap;
+}
+.pwaShortcut i { font-size: 11px; color: var(--rose-lt); }
+
+/* PALETTE */
+.palette { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 24px; }
+.swatch { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.swatchColor { width: 52px; height: 52px; display: block; }
+.swatch span { font-size: 11px; color: var(--muted); }
+.swatch code { font-size: 10px; color: var(--muted); opacity: .7; font-family: monospace; }
+
+/* RESPONSIVE */
+@media (max-width: 860px) {
+  .retoGrid { grid-template-columns: 1fr; gap: 32px; }
+  .veraGrid { grid-template-columns: 1fr; gap: 32px; }
+  .archGrid { grid-template-columns: 1fr; }
+  .stackGrid { grid-template-columns: 1fr 1fr; }
+  .securityGrid { grid-template-columns: 1fr; }
+  .rolesGrid { grid-template-columns: 1fr; }
+  .emailGrid { grid-template-columns: 1fr; }
+  .pwaCard { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .stackGrid { grid-template-columns: 1fr; }
+}
