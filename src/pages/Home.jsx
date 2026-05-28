@@ -78,7 +78,7 @@ export default function Home() {
             <a href="#proyectos" className={styles.btn}>
               <i className="ti ti-layout-grid" /> Ver proyectos
             </a>
-            <a href="https://github.com/rociiiomoraa" target="_blank" rel="noreferrer" className={styles.btn}>
+            <a href="https://github.com/rociiomoraa" target="_blank" rel="noreferrer" className={styles.btn}>
               <i className="ti ti-brand-github" /> GitHub
             </a>
           </div>

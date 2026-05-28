@@ -60,7 +60,7 @@ export default function HecateViajes() {
           <a href="https://hecateviajes.es" target="_blank" rel="noreferrer" className={`${styles.btn} ${styles.btnFilled}`}>
             <i className="ti ti-external-link" /> Ver web en vivo
           </a>
-          <a href="https://esenciastudio.es/portfolio/hecate-viajes/" target="_blank" rel="noreferrer" className={styles.btn}>
+          <a href="https:hecate-viajes/" target="_blank" rel="noreferrer" className={styles.btn}>
             <i className="ti ti-eye" /> Ver case study
           </a>
         </div>
